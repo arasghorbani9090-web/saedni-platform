@@ -1,0 +1,30 @@
+Saedni Platform — Showcase & Documentation License
+Copyright (c) 2026 Aras Ghorbani. All rights reserved.
+
+This repository is a public case study and product portfolio for the Saedni
+platform. It contains documentation, written content, diagrams, screenshots,
+and other media (the "Materials"). It does NOT contain, and does not license,
+the Saedni application source code, database schema, infrastructure, or
+credentials, which are proprietary and private.
+
+PERMITTED
+- You may view, read, and reference the Materials for the purposes of
+  evaluation, review, and non-commercial personal or educational use.
+- You may link to this repository.
+- You may quote brief excerpts with attribution to "Aras Ghorbani — Saedni".
+
+NOT PERMITTED WITHOUT PRIOR WRITTEN PERMISSION
+- Reproducing, redistributing, or republishing the Materials in whole or in
+  substantial part.
+- Using the Materials, in whole or in part, for any commercial purpose.
+- Creating derivative works from the Materials.
+- Using the "Saedni" name, the Arabic wordmark "ساعدني", the logo, or other
+  brand assets, which are trademarks of the Saedni platform and are not
+  licensed for any use.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE MATERIALS.
+
+For permissions, partnerships, or private access to the application, please
+contact the author via the GitHub profile.
