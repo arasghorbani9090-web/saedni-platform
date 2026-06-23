@@ -13,25 +13,15 @@
       <stop offset="0" stop-color="#8a1538" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#8a1538" stop-opacity="0"/>
     </radialGradient>
-    <style>
-      .title { font: 700 92px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
-      .ar    { font: 700 54px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #e0688e; }
-      .sub   { font: 400 30px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #c8c8d2; }
-      .tag   { font: 600 20px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #c8a24b; letter-spacing: 2px; }
-      .chip  { font: 600 19px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #d6d6de; }
-    </style>
   </defs>
 
   <rect width="1200" height="420" fill="url(#bg)"/>
   <rect width="1200" height="420" fill="url(#glow)"/>
 
-  <!-- subtle road line -->
   <line x1="60" y1="338" x2="1140" y2="338" stroke="#2a2a33" stroke-width="2" stroke-dasharray="14 12"/>
 
-  <!-- logo tile -->
   <g transform="translate(70,118)">
     <rect width="180" height="180" rx="42" fill="#ffffff"/>
-    <!-- person pushing car silhouette -->
     <g transform="translate(20,58)" fill="#15233a">
       <circle cx="34" cy="14" r="11"/>
       <path d="M16 86 L30 40 Q34 30 44 34 L78 52 L78 70 L42 70 L30 86 Z"/>
@@ -41,32 +31,21 @@
     </g>
   </g>
 
-  <!-- wordmark -->
-  <text class="title" x="300" y="180">Saedni</text>
-  <text class="ar" x="305" y="240">ساعدني</text>
-  <text class="sub" x="300" y="290">On-demand assistance &amp; service marketplace</text>
-  <text class="tag" x="302" y="330">MOBILE-FIRST · QATAR · MULTILINGUAL</text>
+  <text x="300" y="180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#ffffff">Saedni</text>
+  <text x="305" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#e0688e">ساعدني</text>
+  <text x="300" y="290" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="400" fill="#c8c8d2">On-demand assistance &amp; service marketplace</text>
+  <text x="302" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#c8a24b" letter-spacing="2">MOBILE-FIRST · QATAR · MULTILINGUAL</text>
 
-  <!-- tech chips -->
-  <g transform="translate(300,360)">
-    <g>
-      <rect x="0"   y="0" width="150" height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
-      <text class="chip" x="22" y="27">React Native</text>
-    </g>
-    <g>
-      <rect x="166" y="0" width="86"  height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
-      <text class="chip" x="188" y="27">Expo</text>
-    </g>
-    <g>
-      <rect x="268" y="0" width="120" height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
-      <text class="chip" x="290" y="27">Supabase</text>
-    </g>
-    <g>
-      <rect x="404" y="0" width="128" height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
-      <text class="chip" x="426" y="27">TypeScript</text>
-    </g>
+  <g transform="translate(300,360)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#d6d6de">
+    <rect x="0"   y="0" width="150" height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
+    <text x="22"  y="27">React Native</text>
+    <rect x="166" y="0" width="86"  height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
+    <text x="188" y="27">Expo</text>
+    <rect x="268" y="0" width="120" height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
+    <text x="290" y="27">Supabase</text>
+    <rect x="404" y="0" width="128" height="40" rx="20" fill="#1d1d24" stroke="#2f2f3a"/>
+    <text x="426" y="27">TypeScript</text>
   </g>
 
-  <!-- accent corner -->
   <path d="M1200 0 L1200 150 Q1060 110 1040 0 Z" fill="url(#maroon)" opacity="0.85"/>
 </svg>
