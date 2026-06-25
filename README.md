@@ -202,3 +202,7 @@ engineering, backend architecture, and go-to-market for the Qatar roadside-assis
   <sub>© 2026 Aras Ghorbani. Saedni and the Saedni logo are brand assets of the Saedni platform.<br/>
   This is a showcase repository — documentation and media only. Application source code is private.</sub>
 </p>
+
+## Source Code
+
+The production source code is maintained in a private repository. The portfolio repository demonstrates the architecture, features, and technical design. Source code can be shared for employment or collaboration opportunities under appropriate confidentiality terms.
